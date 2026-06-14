@@ -1,0 +1,29 @@
+[
+  {
+    "intent": "Search the web for recent HVAC rebate info and summarize sources",
+    "userId": "user_demo_123",
+    "args": {
+      "query": "2026 HVAC rebate small business Texas"
+    }
+  },
+  {
+    "intent": "Create a GitHub issue for the checkout bug",
+    "userId": "user_demo_123",
+    "approved": true,
+    "args": {
+      "repo": "git-agent-swarm/kobey-dev-services",
+      "title": "Checkout lead capture fails on same-day service",
+      "body": "Three users hit an error after choosing same-day service."
+    }
+  },
+  {
+    "intent": "Send the client a Gmail follow-up email",
+    "userId": "user_demo_123",
+    "approved": false,
+    "args": {
+      "to": "client@example.com",
+      "subject": "Follow-up on your automation request",
+      "body": "Here is the scope we discussed."
+    }
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "composio-tool-router-demo",
+  "version": "1.0.0",
+  "description": "No-secret connector tool router proof for Composio-style agent actions.",
+  "type": "module",
+  "main": "src/toolRouter.js",
+  "scripts": {
+    "start": "node src/cli.js sample-workflows.json",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "composio",
+    "tool-calling",
+    "agent-tools",
+    "workflow-automation",
+    "api-integration"
+  ],
+  "author": "Kobey Broussard",
+  "license": "MIT"
+}
