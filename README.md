@@ -38,7 +38,7 @@ Optional live integration work would wrap `executePlan(plan, executor)` with a b
 
 Built by Kobey Dev Services as an AI-agent connector orchestration proof.
 
-- Portfolio: https://kobeydev.web.app
+- Portfolio: https://kobeydev.com
 - GitHub org: https://github.com/git-agent-swarm
 - Google Developer profile: https://me.developers.google.com/u/116492041557080639666
 - Composio docs: https://docs.composio.dev/
